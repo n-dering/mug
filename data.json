@@ -1,0 +1,55 @@
+{
+  "products": [
+    {
+      "id": "1767649390662",
+      "name": "Nimbus Headphones",
+      "description": "Built to last with premium materials.",
+      "price": 20,
+      "stock": 0,
+      "category": "electronics"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1767649390581",
+      "customerId": "c-eu-1",
+      "items": [
+        {
+          "productId": "1767649390568",
+          "quantity": 1
+        }
+      ],
+      "total": 11.5,
+      "createdAt": "2026-01-05T21:43:10.580Z"
+    },
+    {
+      "id": "1767649390591",
+      "customerId": "c-asia-1",
+      "items": [
+        {
+          "productId": "1767649390568",
+          "quantity": 1
+        }
+      ],
+      "total": 9.5,
+      "createdAt": "2026-01-05T21:43:10.590Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "c-us-1",
+      "name": "Alice US",
+      "location": "US"
+    },
+    {
+      "id": "c-eu-1",
+      "name": "Bob EU",
+      "location": "Europe"
+    },
+    {
+      "id": "c-asia-1",
+      "name": "Chen Asia",
+      "location": "Asia"
+    }
+  ]
+}
